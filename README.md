@@ -4,20 +4,31 @@
 
 I study how software fails at memory, trust, and privilege boundaries. My research focuses on finding vulnerabilities in complex software, understanding their root causes, and validating their security impact through reproducible analysis.
 
+## Vulnerability Research
 
-## Publicly Credited Vulnerabilities
+### Publicly Disclosed Vulnerabilities
 
-| ID | Target | Finding / Status |
+| ID | Target | Finding |
 | --- | --- | --- |
-| [ZDI-CAN-34852](https://www.zerodayinitiative.com/advisories/upcoming/) | Foxit | Pending Disclosure |
-| [ZDI-CAN-34789](https://www.zerodayinitiative.com/advisories/upcoming/) | Foxit | Pending Disclosure |
-| [ZDI-CAN-33779](https://www.zerodayinitiative.com/advisories/upcoming/) | X.Org | Pending Disclosure |
-| [ZDI-CAN-35258](https://www.zerodayinitiative.com/advisories/upcoming/) | X.Org | Pending Disclosure |
 | [CVE-2026-28857](https://support.apple.com/en-us/126800) | Apple WebKit | Memory-handling vulnerability that could cause an unexpected process crash |
 | [CVE-2022-42291](https://nvidia.custhelp.com/app/answers/detail/a_id/5384) | NVIDIA GeForce Experience | Installer vulnerability potentially leading to data tampering |
 | [CVE-2022-31611](https://nvidia.custhelp.com/app/answers/detail/a_id/5384) | NVIDIA GeForce Experience | Uncontrolled search path potentially leading to privilege escalation and code execution |
 
-*ZDI-CAN entries are publicly credited through the [Zero Day Initiative Upcoming Advisories](https://www.zerodayinitiative.com/advisories/upcoming/) and are pending coordinated disclosure. The Apple WebKit entry credits multiple researchers.*
+*The Apple WebKit advisory credits multiple researchers. All CVE entries link to vendor advisories.*
+
+### Coordinated Disclosures — Pending
+
+| ZDI Case ID | Target | Status |
+| --- | --- | --- |
+| `ZDI-CAN-36299` | X.Org | Pending coordinated disclosure |
+| `ZDI-CAN-36160` | X.Org | Pending coordinated disclosure |
+| `ZDI-CAN-35678` | X.Org | Pending coordinated disclosure |
+| `ZDI-CAN-33779` | X.Org | Pending coordinated disclosure |
+| `ZDI-CAN-35258` | X.Org | Pending coordinated disclosure |
+| `ZDI-CAN-34789` | Foxit | Pending coordinated disclosure |
+| `ZDI-CAN-34852` | Foxit | Pending coordinated disclosure |
+
+*These case identifiers, affected vendors, and researcher credits are publicly listed in the [Zero Day Initiative Upcoming Advisories](https://www.zerodayinitiative.com/advisories/upcoming/). Technical details, proof-of-concept material, and affected-version information are withheld until coordinated disclosure.*
 
 ## Research Focus
 
